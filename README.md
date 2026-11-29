@@ -2,4 +2,4 @@
 | | |
 |---|---|
 | **Project** | testgit (cardsync test) |
-| **Status** | junk, edited on GitHub, then PR |
+| **Status** | junk, edited on GitHub, then PR, then GitHub edit |
